@@ -8,6 +8,7 @@ echo "Installing MLBrain CLI..."
 
 # Clone repo
 echo "Cloning repository..."
+rm -rf /tmp/mlbrain-install
 git clone --depth 1 https://github.com/Zurybr/mlbrain.git /tmp/mlbrain-install
 
 cd /tmp/mlbrain-install
